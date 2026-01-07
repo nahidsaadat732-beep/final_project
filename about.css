@@ -1,0 +1,137 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.nav{
+    display: flex;
+    justify-content: space-between;
+    background-color: #abaaaad7; 
+}
+
+.links a{
+     text-decoration: none;
+     padding-left: 30px;
+     color: black;
+     font-weight: bold;
+}
+.links a:hover{
+    color: gray;
+}
+.links{
+   margin-top: 40px;
+   padding-right: 30px;
+}
+body{
+    background-color: #c5c4c4e1;
+}
+
+
+.aboutUni{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin-top: 40px;
+    padding: 40px;
+    gap:40px;
+    line-height: 1.6;
+}
+
+.aboutUni .imgOne img{
+    width: 500px;
+    height: auto;
+}
+.aboutmore{
+    background-image: url(ddd.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+     background-color: rgba(0, 0, 0, 0.5);
+    background-blend-mode: darken; 
+}
+
+.aboutmore2{
+    margin-top: 50px;
+    margin-left: 50px;
+    margin-right: 50px;
+    line-height: 2;
+    color: rgb(218, 212, 212);
+    font-size: large;
+}
+.aboutmore p{
+    padding-bottom: 40px;
+
+}
+h3{
+    color: white;
+}
+.more-grid .imge img {
+    width: 250px;
+    height: auto;
+}
+.towpart{
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    align-items: stretch;
+    gap: 20px;
+}
+.more-grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    grid-column-gap: 20px;
+    grid-row-gap: 20px;
+    padding: 40px;
+}
+.more-grid .imge img {
+    max-width: 250px; 
+    height: auto;
+    display: block;
+}
+.more-grid .text {
+    width: 250px;            
+    padding: 10px;
+    box-sizing: border-box;
+     color: black;
+}
+.more-grid .text:hover {
+    color: rgb(98, 98, 99);       
+    transition: color 0.3s ease; 
+    cursor: pointer;     
+}
+.more-grid .imge {
+     background-color: rgba(237, 224, 208, 0.856);
+    display: inline-block;    
+    width: fit-content;       
+    margin: 0 auto;          
+    padding: 10px;
+    overflow: hidden;
+}
+.more-grid2 .imge img{
+    width: 500px;
+    height: auto;
+     transition: transform 0.6s ease;
+}
+.more-grid2 .imge {
+    display: inline-block;    
+    width: fit-content;       
+    margin: 0 auto;           
+    background-color: rgba(237, 224, 208, 0.856);
+    padding: 10px;
+    margin-top: 40px;
+    margin-right: 40px;
+     line-height: 1.5;
+
+}
+.more-grid2 .texts:hover {
+    color: rgb(98, 98, 99);       
+    transition: color 0.3s ease; 
+    cursor: pointer;     
+}
+.footer{
+        line-height: 1.5;
+        text-align: center;
+        background-color:  rgba(57, 53, 53, 0.715);
+        padding-bottom: 20px;
+        padding-top: 20px;
+    }
+
+

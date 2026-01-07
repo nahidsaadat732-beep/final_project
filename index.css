@@ -1,0 +1,26 @@
+.nav{
+    display: flex;
+    justify-content: space-between;
+    background-color: #abaaaad7; 
+}
+.links a{
+     text-decoration: none;
+     padding-left: 30px;
+     color: black;
+     font-weight: bold;
+}
+.links a:hover{
+    color: gray;
+}
+.links{
+   margin-top: 40px;
+   padding-right: 30px;
+}
+body{
+    background-image: url(background1.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    flex-direction: column;
+    background-color: rgba(0, 0, 0, 0.5); 
+    background-blend-mode: darken;
+}

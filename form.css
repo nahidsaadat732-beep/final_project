@@ -1,0 +1,64 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.nav{
+    display: flex;
+    justify-content: space-between;
+    background-color: #abaaaad7; 
+}
+.links a{
+     text-decoration: none;
+     padding-left: 30px;
+     color: black;
+     font-weight: bold;
+}
+.links a:hover{
+    color: gray;
+}
+.links{
+   margin-top: 40px;
+   padding-right: 30px;
+}
+body{
+    background-color: #c5c4c4e1;
+}
+.imge img{
+    height: auto;
+    width: 500px;
+}
+h1{
+    text-align: center;
+}
+#container{
+        background-color: rgba(166, 166, 166, 0.715);
+       margin-left: auto;
+       margin-right: auto;
+       padding: 20px;
+       width: 600px;
+       line-height: 1.5;
+       margin-top: 30px;
+       margin-bottom: 30px;
+    }
+    #container label {
+        display: block;
+        margin-top: 10px;
+    }
+    #container label.check{
+         display: inline;
+    }
+  body{
+        background-image: url('ppp.jpg');
+        background-size: cover;
+        background-repeat: no-repeat;
+          background-color: rgba(0, 0, 0, 0.5);
+    background-blend-mode: darken; 
+    }
+    .footer{
+        line-height: 1.5;
+        text-align: center;
+        background-color:  rgba(166, 166, 166, 0.715);
+        padding-bottom: 20px;
+        padding-top: 20px;
+    }
